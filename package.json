@@ -1,0 +1,17 @@
+{
+  "name": "pressbastion-admin",
+  "version": "0.9.7",
+  "private": true,
+  "description": "Admin interface for the PressBastion plugin.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build admin/src/index.js --output-path=admin/build",
+    "start": "wp-scripts start admin/src/index.js --output-path=admin/build"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}
